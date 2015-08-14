@@ -3,7 +3,7 @@
 ##### MAJ et Création mods
 ##### MAJ du site
 ##### Nouveaux serveurs ?
-##### Surveiller les mods et subgame suivants
+##### Surveillance de mods et subgame
 ##### Idées d'Events
 ##### Worldmap
 ##### Monitoring (web)
