@@ -2,14 +2,14 @@
 
 Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 
-- ##### MAJ et Création mods
-- ##### MAJ du site
-- ##### Nouveaux serveurs ?
-- ##### Surveillance de mods et subgame
-- ##### Idées d'Events
-- ##### Worldmap
-- ##### Monitoring (web)
-- ##### Divers
+##### - MAJ et Création mods
+##### - MAJ du site
+##### - Nouveaux serveurs ?
+##### - Surveillance de mods et subgame
+##### - Idées d'Events
+##### - Worldmap
+##### - Monitoring (web)
+##### - Divers
 
 --------------------------------------------------------------------------------------------------------------
 
