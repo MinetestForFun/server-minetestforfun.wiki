@@ -36,22 +36,31 @@
 
 #### Worldmap
 - MTSatellite (https://bitbucket.org/s_l_teichmann/mtsatellite/overview )
+
 Terminé : http://minetestforfun-worldmap.qbuissondebon.info (disponible depuis l’onglet Worldmap du site minetestforfun.qbuissondebon.info)
+
 https://forum.minetest.net/viewtopic.php?f=14&t=10278&p=161822#p161822 / https://bitbucket.org/s_l_teichmann/mtsatellite/issue/1/issue-about-the-compilation
 
 
 #### Monitoring (web)
 ##### A faire
-Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
+- Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
+
 Voir avec ayntest ?
+
 http://grafana.ayntest.net/#/dashboard/file/minetest.json
+
 https://forum.minetest.net/viewtopic.php?f=10&t=11012&hilit=monitor
 
 - Rollback
 Requires the “rollback” privilege.
+
 /rollback_check [range] [seconds] - Check who has last touched a node or near it, max. [seconds] ago (default [range]=0, default [seconds]=86400, which equals 24 hours in real time).
+
 /rollback <player name> [seconds] - Revert actions of a player; default for [seconds] is 60
+
 /rollback <actor name> [seconds]: - Revert actions of an actor (not a player); default for [seconds] is 60
+
 > 1 heure = 3600 secondes
 > 1 jour = 86400 secondes
 > 1 semaine = 604800 secondes
