@@ -6,31 +6,22 @@
 
 --------------------------------------------------------------------------------------------------------------
 
-####Nouveaux serveurs
+#### Nouveaux serveurs
 
-    Minetest Arena, arene et FFA ont ce bastonne à volonté !
-
-    skyblock server (deja pret, comem hg, plus grand chose a faire, certain serveur sont ouvert avec ce subgame)
-
-    Minetest Defense, un style à la HG mais les joueurs sont ensembles et doivent construire une forteresse pour résister le plus longtemps aux monstrs qui arrive (comme le subgame)
+- Skyblock server (deja pret, comem hg, plus grand chose a faire, certain serveur sont ouvert avec ce subgame)
+- Minetest Arena, arene et FFA ont ce bastonne à volonté !
+- Minetest Defense, un style à la HG mais les joueurs sont ensembles et doivent construire une forteresse pour résister le plus longtemps aux monstrs qui arrive (comme le subgame)
 
 
-    Surveiller les mods suivants
+#### Surveiller les mods/subgame suivants
 
-    https://forum.minetest.net/viewtopic.php?f=11&t=6099&start=50#p171161 => torchs style Minetest génial, et peut etre améliorer l'abm en cours par ce que propose jp ?
-
-    Player animation => https://forum.minetest.net/viewtopic.php?f=5&t=10324&view=unread#unread
-
-    FeedList RSSOwl : http://zerobin.qbuissondebon.info/?4928f73eab314517#Jh05xJVNm1Kns6/JJRstqJlsyTaiSlGyOQLC1q1DcYw= (Un système de surveillance par flux RSS a été mis en place sur mon aggrégateur de flux j’enverrai la liste)
-
-
-    Surveiller les subgame/server suivants
-
-    Carbone (https://gitorious.org/calinou/carbone/activities ) (dernière MAJ 03/03/15)
-
-    BFD (https://github.com/Jordach/big_freaking_dig ) (dernière MAJ 03/03/15)
-
-    Mineclone de Davedevils
+- https://forum.minetest.net/viewtopic.php?f=11&t=6099&start=50#p171161 => torchs style Minetest, et peut etre améliorer l'abm en cours par ce que propose jp ?
+- Player animation => https://forum.minetest.net/viewtopic.php?f=5&t=10324&view=unread#unread
+- FeedList RSSOwl : http://zerobin.qbuissondebon.info/?4928f73eab314517#Jh05xJVNm1Kns6/JJRstqJlsyTaiSlGyOQLC1q1DcYw= (Un système de surveillance par flux RSS a été mis en place sur mon aggrégateur de flux j’enverrai la liste)
+- Surveiller les subgame/server suivants
+- Carbone (https://gitorious.org/calinou/carbone/activities ) (dernière MAJ 03/03/15)
+- BFD (https://github.com/Jordach/big_freaking_dig ) (dernière MAJ 03/03/15)
+- Mineclone de Davedevils
 
 
     Event (idées)
