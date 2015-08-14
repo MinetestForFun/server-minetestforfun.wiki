@@ -14,19 +14,6 @@ Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 
 --------------------------------------------------------------------------------------------------------------
 
-#### Idées d'Events
-- x vs x au château communautaire (japp)
-- nouvel event 1vs1 ou 2vs2 à l'arène
-- nouvel event mobs vs 1/2 joueur à l'arène
-- un temple type "Aztèque" rempli de pièges (Mesecons)
-- mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabman)mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabm
-- Cavern Run (Une course basé sur le type de jeu runner), une course linéaire dans une caverne avec des pièges à esquiver sans arreter de courrir (si vous connaissez ce genre de jeu, vous devriez comprendre l'idée http://4.bp.blogspot.com/-y7-GC_vbOt0/T3G_Q04EcOI/AAAAAAAAAmQ/qckSL2hwYdA/s1600/obstacles.png )
-- course de bateaux (obani)
-- Course de luge avec l'objet du mod snow nommé sled sur de la neige (évident ^^) (JAPP) => la sled/luge ne fonctionne pas => demande de check faite sur le forum pour le modder
-- chasse au trésor avec le mod compassgps
-- course en ligne droite avec piège, à la fin il y a plusieurs coffres, dans un coffre il ce trouve un épée, il ne doit rester plus qu'un joueur ! => Obani
-
-
 #### Worldmap
 - MTSatellite (https://bitbucket.org/s_l_teichmann/mtsatellite/overview )
 
