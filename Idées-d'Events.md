@@ -1,4 +1,3 @@
-#### Idées d'Events
 - x vs x au château communautaire (japp)
 - nouvel event 1vs1 ou 2vs2 à l'arène
 - nouvel event mobs vs 1/2 joueur à l'arène
