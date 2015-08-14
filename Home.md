@@ -2,29 +2,29 @@
 
 ##MAJ/Création mods
 ###Basse priorité
-    colorer les pseudos des joueurs, intéressant ? https://forum.minetest.net/viewtopic.php?f=9&t=12197&view=unread#unread
+- colorer les pseudos des joueurs, intéressant ? https://forum.minetest.net/viewtopic.php?f=9&t=12197&view=unread#unread
 
-    quoiqu'il arrive => couleur spécial pour les modérateurs/administrateurs
+- quoiqu'il arrive => couleur spécial pour les modérateurs/administrateurs
 
-    système ouvert : chaque joueur choisit sa couleur à l'aide d'une commande ou bouton inventaire, et change quand il le souhaite
+- système ouvert : chaque joueur choisit sa couleur à l'aide d'une commande ou bouton inventaire, et change quand il le souhaite
 
-    système fermé : chaque couleur est assigné a des statuts (megabuilder/joueur normal ou nouveau, vétéran, etc..)
+- système fermé : chaque couleur est assigné a des statuts (megabuilder/joueur normal ou nouveau, vétéran, etc..)
 
-    système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plus ils tuent de joueurs, plus leurs pseudos virent au rouge (quand le joueur meurt de la main D'UN AUTRE JOUEUR UNIQUEMENT, il perd une partie de sa couleur rouge)
+- système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plus ils tuent de joueurs, plus leurs pseudos virent au rouge (quand le joueur meurt de la main D'UN AUTRE JOUEUR UNIQUEMENT, il perd une partie de sa couleur rouge)
 
-    PAS NECESSAIRE POUR L'INSTANT => évite le flood caht avec message trop grand https://forum.minetest.net/viewtopic.php?f=9&t=12560
+- PAS NECESSAIRE POUR L'INSTANT => évite le flood caht avec message trop grand https://forum.minetest.net/viewtopic.php?f=9&t=12560
 
-    idées de mobs a reprendre ? https://forum.minetest.net/viewtopic.php?f=11&t=11813&view=unread#p175750
+- idées de mobs a reprendre ? https://forum.minetest.net/viewtopic.php?f=11&t=11813&view=unread#p175750
 
-    mobs dans l'eau : https://forum.minetest.net/viewtopic.php?f=9&t=12652
+- mobs dans l'eau : https://forum.minetest.net/viewtopic.php?f=9&t=12652
 
-    message centré pour certain message uniquement (mort ? info perso ? autre ?) https://forum.minetest.net/viewtopic.php?f=9&t=12720&view=unread#unread
+- message centré pour certain message uniquement (mort ? info perso ? autre ?) https://forum.minetest.net/viewtopic.php?f=9&t=12720&view=unread#unread
 
-    mobs volant : https://forum.minetest.net/viewtopic.php?f=9&t=12688&view=unread#unread
+- mobs volant : https://forum.minetest.net/viewtopic.php?f=9&t=12688&view=unread#unread
 
-    nouveau xfences/xwalls : https://forum.minetest.net/viewtopic.php?f=9&t=12882 (aussi dnas xdecor...)
+- nouveau xfences/xwalls : https://forum.minetest.net/viewtopic.php?f=9&t=12882 (aussi dnas xdecor...)
 
-    https://forum.minetest.net/viewtopic.php?f=9&t=13018&view=unread#p186856
+- https://forum.minetest.net/viewtopic.php?f=9&t=13018&view=unread#p186856
 
 
 ###Normal priorité
