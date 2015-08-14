@@ -1,20 +1,18 @@
-#Minetest to do list (MFF)
+# Minetest to do list (MFF)
 
 #### MAJ et/ou Création mods
 #### MAJ du site
-
+#### Nouveaux serveurs
 
 --------------------------------------------------------------------------------------------------------------
 
 #### Nouveaux serveurs
-
 - Skyblock server (deja pret, comem hg, plus grand chose a faire, certain serveur sont ouvert avec ce subgame)
 - Minetest Arena, arene et FFA ont ce bastonne à volonté !
 - Minetest Defense, un style à la HG mais les joueurs sont ensembles et doivent construire une forteresse pour résister le plus longtemps aux monstrs qui arrive (comme le subgame)
 
 
 #### Surveiller les mods/subgame suivants
-
 - https://forum.minetest.net/viewtopic.php?f=11&t=6099&start=50#p171161 => torchs style Minetest, et peut etre améliorer l'abm en cours par ce que propose jp ?
 - Player animation => https://forum.minetest.net/viewtopic.php?f=5&t=10324&view=unread#unread
 - FeedList RSSOwl : http://zerobin.qbuissondebon.info/?4928f73eab314517#Jh05xJVNm1Kns6/JJRstqJlsyTaiSlGyOQLC1q1DcYw= (Un système de surveillance par flux RSS a été mis en place sur mon aggrégateur de flux j’enverrai la liste)
@@ -23,68 +21,40 @@
 - BFD (https://github.com/Jordach/big_freaking_dig ) (dernière MAJ 03/03/15)
 - Mineclone de Davedevils
 
-
-    Event (idées)
-
-    x vs x au château communautaire (japp)
-
-    nouvel event 1vs1 ou 2vs2 à l'arène
-
-    nouvel event mobs vs 1/2 joueur à l'arène
-
-    un temple type "Aztèque" rempli de pièges (Mesecons)
-
-    mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabman)mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabm
-
-    Cavern Run (Une course basé sur le type de jeu runner), une course linéaire dans une caverne avec des pièges à esquiver sans arreter de courrir (si vous connaissez ce genre de jeu, vous devriez comprendre l'idée http://4.bp.blogspot.com/-y7-GC_vbOt0/T3G_Q04EcOI/AAAAAAAAAmQ/qckSL2hwYdA/s1600/obstacles.png )
-
-    course de bateaux (obani)
-
-    Course de luge avec l'objet du mod snow nommé sled sur de la neige (évident ^^) (JAPP) => la sled/luge ne fonctionne pas => demande de check faite sur le forum pour le modder
-
-    chasse au trésor avec le mod compassgps
-
-    course en ligne droite avec piège, à la fin il y a plusieurs coffres, dans un coffre il ce trouve un épée, il ne doit rester plus qu'un joueur ! => Obani
+#### Event (idées)
+- x vs x au château communautaire (japp)
+- nouvel event 1vs1 ou 2vs2 à l'arène
+- nouvel event mobs vs 1/2 joueur à l'arène
+- un temple type "Aztèque" rempli de pièges (Mesecons)
+- mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabman)mettre des trampolines et des pic au plafond, et on dois choisir un trampoline pour passer au niveau suivant, donc soit on passe par le trou du plafonc sois on se prend des pic (crabm
+- Cavern Run (Une course basé sur le type de jeu runner), une course linéaire dans une caverne avec des pièges à esquiver sans arreter de courrir (si vous connaissez ce genre de jeu, vous devriez comprendre l'idée http://4.bp.blogspot.com/-y7-GC_vbOt0/T3G_Q04EcOI/AAAAAAAAAmQ/qckSL2hwYdA/s1600/obstacles.png )
+- course de bateaux (obani)
+- Course de luge avec l'objet du mod snow nommé sled sur de la neige (évident ^^) (JAPP) => la sled/luge ne fonctionne pas => demande de check faite sur le forum pour le modder
+- chasse au trésor avec le mod compassgps
+- course en ligne droite avec piège, à la fin il y a plusieurs coffres, dans un coffre il ce trouve un épée, il ne doit rester plus qu'un joueur ! => Obani
 
 
-    Worldmap
-
-    MTSatellite (https://bitbucket.org/s_l_teichmann/mtsatellite/overview )
-
-    Terminé : http://minetestforfun-worldmap.qbuissondebon.info (disponible depuis l’onglet Worldmap du site minetestforfun.qbuissondebon.info)
-
-    https://forum.minetest.net/viewtopic.php?f=14&t=10278&p=161822#p161822 / https://bitbucket.org/s_l_teichmann/mtsatellite/issue/1/issue-about-the-compilation
+#### Worldmap
+- MTSatellite (https://bitbucket.org/s_l_teichmann/mtsatellite/overview )
+Terminé : http://minetestforfun-worldmap.qbuissondebon.info (disponible depuis l’onglet Worldmap du site minetestforfun.qbuissondebon.info)
+https://forum.minetest.net/viewtopic.php?f=14&t=10278&p=161822#p161822 / https://bitbucket.org/s_l_teichmann/mtsatellite/issue/1/issue-about-the-compilation
 
 
-    Monitoring (web)
+#### Monitoring (web)
+##### A faire
+Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
+Voir avec ayntest ?
+http://grafana.ayntest.net/#/dashboard/file/minetest.json
+https://forum.minetest.net/viewtopic.php?f=10&t=11012&hilit=monitor
 
-    A faire :
-
-    Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
-
-    Voir avec ayntest ?
-
-    http://grafana.ayntest.net/#/dashboard/file/minetest.json
-
-    https://forum.minetest.net/viewtopic.php?f=10&t=11012&hilit=monitor
-
-
-    Rollback
-
-    Requires the “rollback” privilege.
-
-    /rollback_check [range] [seconds] - Check who has last touched a node or near it, max. [seconds] ago (default [range]=0, default [seconds]=86400, which equals 24 hours in real time).
-
-    /rollback <player name> [seconds] - Revert actions of a player; default for [seconds] is 60
-
-    /rollback <actor name> [seconds]: - Revert actions of an actor (not a player); default for [seconds] is 60
-
-    1 heure = 3600 secondes
-
-    1 jour = 86400 secondes
-
-    1 semaine = 604800 secondes
-
+- Rollback
+Requires the “rollback” privilege.
+/rollback_check [range] [seconds] - Check who has last touched a node or near it, max. [seconds] ago (default [range]=0, default [seconds]=86400, which equals 24 hours in real time).
+/rollback <player name> [seconds] - Revert actions of a player; default for [seconds] is 60
+/rollback <actor name> [seconds]: - Revert actions of an actor (not a player); default for [seconds] is 60
+> 1 heure = 3600 secondes
+> 1 jour = 86400 secondes
+> 1 semaine = 604800 secondes
 
 #### Divers
 
