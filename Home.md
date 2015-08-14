@@ -1,8 +1,13 @@
 # Minetest to do list (MFF)
 
-#### MAJ et/ou Création mods
-#### MAJ du site
-#### Nouveaux serveurs
+##### MAJ et/ou Création mods
+##### MAJ du site
+##### Nouveaux serveurs
+##### Surveiller les mods/subgame suivants
+##### Idées d'Events
+##### Worldmap
+##### Monitoring (web)
+##### Divers
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -21,7 +26,7 @@
 - BFD (https://github.com/Jordach/big_freaking_dig ) (dernière MAJ 03/03/15)
 - Mineclone de Davedevils
 
-#### Event (idées)
+#### Idées d'Events
 - x vs x au château communautaire (japp)
 - nouvel event 1vs1 ou 2vs2 à l'arène
 - nouvel event mobs vs 1/2 joueur à l'arène
@@ -43,7 +48,6 @@ https://forum.minetest.net/viewtopic.php?f=14&t=10278&p=161822#p161822 / https:/
 
 
 #### Monitoring (web)
-##### A faire
 - Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
 
 Voir avec ayntest ?
