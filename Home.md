@@ -3,13 +3,13 @@
 Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 
 #### Naviguer dans les sections suivantes
-###### - MAJ et Création mods
+###### - Idées d'Events
 ###### - MAJ du site
+###### - MAJ et Création mods
+###### - Mémo
+###### - Monitoring
 ###### - Nouveaux serveurs ?
 ###### - Surveillance de mods et subgame
-###### - Idées d'Events
-###### - Monitoring
-###### - Mémo
 
 --------------------------------------------------------------------------------------------------------------
 
