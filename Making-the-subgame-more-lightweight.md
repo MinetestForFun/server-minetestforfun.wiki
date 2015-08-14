@@ -39,3 +39,4 @@ Disabled mod | MT version | MFF Commit | RAM usage
 `mesecons`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `173776 kB` = **`174 MB` !**
 `plantlife_modpack` | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `15632 kB` = `16 MB`
 `sea` | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `6480 kB` = `6.5 MB`
+`homedecor_modpack` | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `134816 kB` = **`135 MB` !**
