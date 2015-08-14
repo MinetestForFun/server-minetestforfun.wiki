@@ -1,5 +1,7 @@
 # Minetest to do list (MFF)
 
+Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
+
 ##### MAJ et Création mods
 ##### MAJ du site
 ##### Nouveaux serveurs ?
