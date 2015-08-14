@@ -14,28 +14,25 @@
 
 
 LE JEU > Information sur le serveur
-
-    A jour du 24/03/15
+A jour du 24/03/15
 
 
 Galerie :
-    Faire des photos panoramiques de différents endroits du serveur, à l'exterieur, sous terre et dans le nether
-    Faire des photos avec des joueurs pour montrer la communauté
-    Faire quelques photos montrant l'interface joueur (skins, craft guide,etc...)
-    Nouvelle bannière dans laquelle nous mettrons les photos du serveur
+- Faire des photos panoramiques de différents endroits du serveur, à l'exterieur, sous terre et dans le nether
+- Faire des photos avec des joueurs pour montrer la communauté
+- Faire quelques photos montrant l'interface joueur (skins, craft guide,etc...)
+- Nouvelle bannière dans laquelle nous mettrons les photos du serveur
 
-LE JEU > Liste des "mod" :
+LE JEU > Liste des "mod"
 
-    Mettre à jour les tableaux de "liste des mods", les tableaux sont disponibles ici :  https://github.com/Ombridride/minetest-minetestforfun-server/blob/master/Tableau-valeurs-MFF.ods
+- Mettre à jour les tableaux de "liste des mods", les tableaux sont disponibles ici :  https://github.com/Ombridride/minetest-minetestforfun-server/blob/master/Tableau-valeurs-MFF.ods
 
-    PLUS A JOUR (ajout slimes, modifs de caractéristiques diverses), bientot ghoat et zombies (et minotaur)... et yeti, => le tableur est a jour sur le tableur, il faut donc maintenant le mettre sur le site
-
-
-"TELECHARGEMENT" :
-
-    A jour du 24/03/15
+- PLUS A JOUR (ajout slimes, modifs de caractéristiques diverses), bientot ghoat et zombies (et minotaur)... et yeti, => le tableur est a jour sur le tableur, il faut donc maintenant le mettre sur le site
 
 
-"NOUS SOUTENIR" :
+"TELECHARGEMENT"
+- A jour du 24/03/15
 
-    A jour du 24/03/15
+
+"NOUS SOUTENIR"
+- A jour du 24/03/15
