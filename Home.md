@@ -84,6 +84,6 @@ Wiki de l'IRC: http://wiki.minetest.net/Mods/IRC
 - 1 Gold Coin = 10 Silver Coins = 100 Copper Coins
     A faire :
 
-    Mettre en place sauvegarde en RSYNC (compressé, en différentiel et avec une synchro une fois toutes les 72h) de tout depuis le répertoire /home/quentinbd/* de la VM de Minetest
+- Mettre en place sauvegarde en RSYNC (compressé, en différentiel et avec une synchro une fois toutes les 72h) de tout depuis le répertoire /home/quentinbd/* de la VM de Minetest
 
 (Toutes les autres bonnes idées sur les pages actuelles / nouvelles pages sont les bienvenues, nous pouvons en discuter)
