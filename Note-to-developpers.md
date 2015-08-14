@@ -1,3 +1,5 @@
+Want to learn Lua ? Have a look here : [http://rubenwardy.com/minetest_modding_book/index.html](http://rubenwardy.com/minetest_modding_book/index.html)
+
 Recently many changes have been made in the repository. New methods have been
 adopted for pushing/pulling from the repository. You will find here the most
 importants
