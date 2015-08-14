@@ -6,8 +6,8 @@ Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 ###### - Idées d'Events
 ###### - MAJ du site
 ###### - MAJ et Création mods
-###### - Mémo
 ###### - Monitoring
+###### - Mémo
 ###### - Nouveaux serveurs ?
 ###### - Surveillance de mods et subgame
 
