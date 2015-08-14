@@ -3,7 +3,9 @@ adopted for pushing/pulling from the repository. You will find here the most
 importants
 
 #### When you are pushing
+
 After committing, you will need to reproduce your changes on parallel branches.
+
 For example, if you commit on master :
 
     > git format-patch HEAD~<amount of commits to reproduce> --stdout > patch_for_branch.patch
@@ -27,10 +29,12 @@ If you want to check whether or not you will have to resolve merge conflicts :
 If you get errors, then git am will require you to solve merge conflicts.
 
 #### When a parallel branch cannot be pulled
+
 WIP works are often put on parallel branch to not disturb simple
 updates or fixes for mods (even if they should be reproduced on these
 branches as shown above). However, there might be problems, requiring
 devs to 'forcepush' on the branches.
+
 __*Note:*__ It will never happen on `master`
 
 If you cannot pull, then, here is what to do :
@@ -42,6 +46,8 @@ If you cannot pull, then, here is what to do :
     > git pull origin <parallel branch>
 
 This will delete your copy of the branch, create a new one, and replace
-it with the remote content. You can also :
+it with the remote content. 
+
+You can also :
 
     > git pull --force
