@@ -2,7 +2,7 @@
 
 ##### MAJ et Création mods
 ##### MAJ du site
-##### Nouveaux serveurs
+##### Nouveaux serveurs ?
 ##### Surveiller les mods/subgame suivants
 ##### Idées d'Events
 ##### Worldmap
@@ -10,12 +10,6 @@
 ##### Divers
 
 --------------------------------------------------------------------------------------------------------------
-
-#### Nouveaux serveurs
-- Skyblock server (deja pret, comem hg, plus grand chose a faire, certain serveur sont ouvert avec ce subgame)
-- Minetest Arena, arene et FFA ont ce bastonne à volonté !
-- Minetest Defense, un style à la HG mais les joueurs sont ensembles et doivent construire une forteresse pour résister le plus longtemps aux monstrs qui arrive (comme le subgame)
-
 
 #### Surveiller les mods/subgame suivants
 - https://forum.minetest.net/viewtopic.php?f=11&t=6099&start=50#p171161 => torchs style Minetest, et peut etre améliorer l'abm en cours par ce que propose jp ?
