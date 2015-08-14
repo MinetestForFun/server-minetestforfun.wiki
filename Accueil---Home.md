@@ -2,6 +2,7 @@
 
 Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 
+### Naviguer dans les sections suivantes
 ##### - MAJ et Création mods
 ##### - MAJ du site
 ##### - Nouveaux serveurs ?
