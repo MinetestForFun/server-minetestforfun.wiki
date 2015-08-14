@@ -1,5 +1,3 @@
-#### Mémo
-
 - Rollback
 
 Requires the “rollback” privilege.
