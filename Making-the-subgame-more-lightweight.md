@@ -36,3 +36,4 @@ Disabled mod | MT version | MFF Commit | RAM usage
 `mobs`       | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `33020 kB` = `33 MB`
 `ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `953684 kB` = **`954 MB` !!!**
 `jukebox`    | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `51536 kB` = `52 MB`
+`mesecons`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `173776 kB` = **`174 MB` !**
