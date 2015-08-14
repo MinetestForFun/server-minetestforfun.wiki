@@ -1,0 +1,36 @@
+Currently, MFF uses a pretty big amount of RAM, often causing `bad alloc` exceptions, especially on Windows.
+
+This prevents many players from joining the server and playing with us.
+
+The goal is to reduce MFF's RAM consumption by determining each mod's memory usage. This is achieved by measuring the memory usage delta between a world loaded with and without a specific mod (and mods depending on it):
+first, create a dummy world, preferably non-empty (either `singlenode` with `watershed` enabled, or any of the default mapgens), then enable all MFF mods on it (to the exception of `watershed` if not required and the `irc(_commands)` mod which can fail since it loads a binary module). Load the world and let it generate terrain around you.
+Then, follow these steps (Linux/BSD/OSX only):
+
+1. Launch Minetest, and configure the mods to be loaded or not.
+2. **Restart** Minetest, load the world, don't move and wait for the map to be fully loaded.
+3. Get memory usage info using the command line: `cat /proc/$(ps --no-headers -C minetest -o pid)/status | grep Vm`
+4. Close Minetest
+
+Its output looks like this:
+```
+VmPeak:  1506180 kB
+VmSize:  1478828 kB
+VmLck:         0 kB
+VmPin:         0 kB
+VmHWM:    427572 kB
+VmRSS:    427572 kB
+VmData:  1084712 kB
+VmStk:       152 kB
+VmExe:      6236 kB
+VmLib:     40084 kB
+VmPTE:      1480 kB
+VmPMD:        20 kB
+VmSwap:        0 kB
+```
+The interesting line is `VmSize`, which tells actual memory usage. Run those steps for different mod configurations, then do you usual math to determine how much a mod eats memory.
+
+Please note disabling a mod also disables mod that have a hard dependency on it. They should be listed between parentheses.
+
+Disabled mod | MT version | MFF Commit | RAM usage
+-------------|------------|------------|----------
+`mobs`       | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `33020 kB` = `33 MB`
