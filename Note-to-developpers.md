@@ -2,7 +2,7 @@ Recently many changes have been made in the repository. New methods have been
 adopted for pushing/pulling from the repository. You will find here the most
 importants
 
-### When you are pushing
+#### When you are pushing
 After committing, you will need to reproduce your changes on parallel branches.
 For example, if you commit on master :
 
@@ -26,7 +26,7 @@ If you want to check whether or not you will have to resolve merge conflicts :
 
 If you get errors, then git am will require you to solve merge conflicts.
 
-### When a parallel branch cannot be pulled
+#### When a parallel branch cannot be pulled
 WIP works are often put on parallel branch to not disturb simple
 updates or fixes for mods (even if they should be reproduced on these
 branches as shown above). However, there might be problems, requiring
