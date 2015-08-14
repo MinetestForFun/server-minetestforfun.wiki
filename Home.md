@@ -1,6 +1,6 @@
 # Minetest to do list (MFF)
 
-##### MAJ et/ou Création mods
+##### MAJ et Création mods
 ##### MAJ du site
 ##### Nouveaux serveurs
 ##### Surveiller les mods/subgame suivants
