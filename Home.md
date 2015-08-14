@@ -8,19 +8,10 @@ Bienvenue sur le Wiki du dépôt du serveur __MinetestForFun__
 ##### - Nouveaux serveurs ?
 ##### - Surveillance de mods et subgame
 ##### - Idées d'Events
-##### - Worldmap
 ##### - Monitoring (web)
 ##### - Divers
 
 --------------------------------------------------------------------------------------------------------------
-
-#### Worldmap
-- MTSatellite (https://bitbucket.org/s_l_teichmann/mtsatellite/overview )
-
-Terminé : http://minetestforfun-worldmap.qbuissondebon.info (disponible depuis l’onglet Worldmap du site minetestforfun.qbuissondebon.info)
-
-https://forum.minetest.net/viewtopic.php?f=14&t=10278&p=161822#p161822 / https://bitbucket.org/s_l_teichmann/mtsatellite/issue/1/issue-about-the-compilation
-
 
 #### Monitoring (web)
 - Zabbix => Grafana (http://grafana.org/ ) avec le plugin https://github.com/alexanderzobnin/grafana-zabbix
