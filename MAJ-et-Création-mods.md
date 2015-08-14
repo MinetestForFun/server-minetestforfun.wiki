@@ -1,4 +1,3 @@
-##MAJ/Création mods
 ###Basse priorité
 - colorer les pseudos des joueurs, intéressant ? https://forum.minetest.net/viewtopic.php?f=9&t=12197&view=unread#unread
 
