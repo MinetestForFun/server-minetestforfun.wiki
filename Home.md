@@ -1,8 +1,7 @@
-Minetest to do list (MFF)
+#Minetest to do list (MFF)
 
-MAJ/Création mods
-Basse priorité :
-
+##MAJ/Création mods
+###Basse priorité
     colorer les pseudos des joueurs, intéressant ? https://forum.minetest.net/viewtopic.php?f=9&t=12197&view=unread#unread
 
     quoiqu'il arrive => couleur spécial pour les modérateurs/administrateurs
@@ -28,10 +27,8 @@ Basse priorité :
     https://forum.minetest.net/viewtopic.php?f=9&t=13018&view=unread#p186856
 
 
-Normal priorité :
-
-    Update de :
-
+###Normal priorité
+Update de
 
 
 CLASSES
@@ -98,7 +95,7 @@ Seul à pouvoir reformer des cristaux de mese à partir de fragments
 Bonus de vitesse: +20% en minage
 Reçoit 2 large bags
 
-Haute priorité :
+### Haute priorité :
 
     Une fois en release, ajouter questframwork https://github.com/TeTpaAka/quests et skillframwork https://forum.minetest.net/viewtopic.php?f=9&t=11406&view=unread#unread - MAIS faire une batterie de tests !
 
