@@ -1,15 +1,19 @@
 ###Basse priorité
 - colorer les pseudos des joueurs, intéressant ? https://forum.minetest.net/viewtopic.php?f=9&t=12197&view=unread#unread
 
-- quoiqu'il arrive => couleur spécial pour les modérateurs/administrateurs
+quoiqu'il arrive => couleur spécial pour les modérateurs/administrateurs
 
-- système ouvert : chaque joueur choisit sa couleur à l'aide d'une commande ou bouton inventaire, et change quand il le souhaite
+système ouvert : chaque joueur choisit sa couleur à l'aide d'une commande ou bouton inventaire, et change quand il le souhaite
 
-- système fermé : chaque couleur est assigné a des statuts (megabuilder/joueur normal ou nouveau, vétéran, etc..)
+OU
 
-- système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plus ils tuent de joueurs, plus leurs pseudos virent au rouge (quand le joueur meurt de la main D'UN AUTRE JOUEUR UNIQUEMENT, il perd une partie de sa couleur rouge)
+système fermé : chaque couleur est assigné a des statuts (megabuilder/joueur normal ou nouveau, vétéran, etc..)
 
-- PAS NECESSAIRE POUR L'INSTANT => évite le flood caht avec message trop grand https://forum.minetest.net/viewtopic.php?f=9&t=12560
+OU
+
+système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plus ils tuent de joueurs, plus leurs pseudos virent au rouge (quand le joueur meurt de la main D'UN AUTRE JOUEUR UNIQUEMENT, il perd une partie de sa couleur rouge)
+
+- PAS NECESSAIRE POUR L'INSTANT => évite le flood chat avec message trop grand https://forum.minetest.net/viewtopic.php?f=9&t=12560
 
 - idées de mobs a reprendre ? https://forum.minetest.net/viewtopic.php?f=11&t=11813&view=unread#p175750
 
