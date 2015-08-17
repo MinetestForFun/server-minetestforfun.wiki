@@ -29,8 +29,6 @@ système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plu
 
 
 ###Normal priorité
-Update de
-
 
 CLASSES
 
@@ -98,7 +96,4 @@ Reçoit 2 large bags
 
 ### Haute priorité :
 
-- Une fois en release, ajouter questframwork https://github.com/TeTpaAka/quests et skillframwork https://forum.minetest.net/viewtopic.php?f=9&t=11406&view=unread#unread - MAIS faire une batterie de tests !
-
-
-- MAJ IRC échoué : http://zerobin.qbuissondebon.info/?ff4c79c24e98ca33#+Ce35FXiUxotW7UKDR9P9pqII8FVUQnYKGrNviXkFFY= => Nécessite une recompilation dans le flag PREFIX
+(rien)
