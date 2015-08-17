@@ -13,11 +13,17 @@ Requires the “rollback” privilege.
 > 1 semaine = 604800 secondes
 
 - Commande pour encoder news.txt (ou autres) en UTF-8
+
 iconv -f iso-8859-14 -t utf-8 news.txt > news2.txt 
+
 - Adresse de l’IRC : #minetestforfun @ irc.inchra.net (irc://irc.inchra.net/#minetestforfun)
+
 Wiki de l'IRC: http://wiki.minetest.net/Mods/IRC
+
 - Commande pour régénérer une zone de la map (peut faire lagguer) :
+
 /deleteblocks (40 -20040 -685) (290 -19950 -496)
+
 - Commande pour ce connecter au MFF-Bot et pouvoir utiliser les “irc_commands” :
 /msg MFF-Bot login Darcidride i*******
 - Commandes pour Areas : https://github.com/ShadowNinja/areas
