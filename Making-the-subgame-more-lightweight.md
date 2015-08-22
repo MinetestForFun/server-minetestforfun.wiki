@@ -8,7 +8,7 @@ Then, follow these steps (Linux/BSD/OSX only):
 
 1. Launch Minetest, and configure the mods to be loaded or not.
 2. **Restart** Minetest, load the world, don't move and wait for the map to be fully loaded.
-3. Get memory usage info using the command line: `cat /proc/$(ps --no-headers -C minetest -o pid)/status | grep Vm`
+3. Get memory usage info using the command line: `cat /proc/$(ps --no-headers -C minetest -o pid | xargs)/status | grep Vm`
 4. Close Minetest
 
 Its output looks like this:
@@ -27,14 +27,14 @@ VmPTE:      1480 kB
 VmPMD:        20 kB
 VmSwap:        0 kB
 ```
-The interesting line is `VmSize`, which tells actual memory usage. Run those steps for different mod configurations, then do you usual math to determine how much a mod eats memory.
+The interesting line is `VmSize`, which tells actual memory usage. Run those steps for different mod configurations, then do your usual math to determine how much a mod eats memory.
 
 Please note disabling a mod also disables mod that have a hard dependency on it. They should be listed between parentheses.
 
 Disabled mod | MT version | MFF Commit | RAM usage
 -------------|------------|------------|----------
 `mobs`       | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `33020 kB` = `33 MB`
-**OLD** `ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `953684 kB` = **`954 MB` !!!** (need to be re-checked since the last update of this mod)
+**OLD** `ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `953684 kB` = **`954 MB` !!!**
 `ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [471915c](MinetestForFun/minetest-minetestforfun-server/commit/471915c1cd6587e34cb8912daf6303f1fc9c47ca) | `19928 kB` = `20 MB`
 `jukebox`    | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `51536 kB` = `52 MB`
 `mesecons`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `173776 kB` = **`174 MB` !**
