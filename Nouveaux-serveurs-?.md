@@ -14,4 +14,4 @@
  - MinetestForFun **ARENA** :
  - MinetestForFun **DEFENCE** : *palige*, *Cyberpangolin*, *jg*, *Ataron*
  - MinetestForFun **BROS** : *Obani*, *Gael-de-Sailly*
- - MinetestForFun **BATTLE TOWERS** :
+ - MinetestForFun **BATTLE TOWERS** : *Remi-de-Pain*
