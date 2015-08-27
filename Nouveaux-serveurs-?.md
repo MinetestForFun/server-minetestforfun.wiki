@@ -9,7 +9,7 @@
 
 #### VOTE
  - MinetestForFun **SKYBLOCK** : Mg, Darcidride, Crabman
- - MinetestForFun **MAGICHET : JAPP
+ - MinetestForFun **MAGICHET** : JAPP
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
  - MinetestForFun **DEFENCE** :
