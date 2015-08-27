@@ -8,10 +8,10 @@
 - Battle Towers (https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127)
 
 #### VOTE
-MinetestForFun SKYBLOCK : Mg, Darcidride
-MinetestForFun MAGICHET : 
-MinetestForFun BROS :
-MinetestForFun ARENA :
-MinetestForFun REACH THE SURFACE :
-MinetestForFun DEFENSE :
-MinetestForFun BATTLE TOWERS :
+ - MinetestForFun SKYBLOCK : Mg, Darcidride
+ - MinetestForFun MAGICHET : 
+ - MinetestForFun BROS :
+ - MinetestForFun ARENA :
+ - MinetestForFun REACH THE SURFACE :
+ - MinetestForFun DEFENSE :
+ - MinetestForFun BATTLE TOWERS :
