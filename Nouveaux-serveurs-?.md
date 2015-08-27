@@ -5,7 +5,7 @@
 - Minetest Arena, Free For All Arena or Team Death Match Arena (This subgame consists to make a fight with no end in a big arena, with or without team. You are here just to fight!)
 - Minetest Defence (This subgame consists to build a fortress in cooperation with other players to resist as long as possible to the monsters waves.)
 - Minetest Bros (Mario Bros like game, with 10 to 20 single different races/JumpingPuzzle with a duration of approximatively 5 minutes, and a point to reach for win the game.)
-- Battle Towers [https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127]() (This subgame consists to sack treasurers in dungeons full of monsters and traps !)
+- Battle Towers [https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127](from this topic forum) (This subgame consists to sack treasurers in dungeons full of monsters and traps !)
 
 #### VOTE
  - MinetestForFun **SKYBLOCK** : *Mg*, *Darcidride*, *Crabman*, *gravgun*, *b91b*
