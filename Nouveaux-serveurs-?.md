@@ -1,6 +1,6 @@
 #### Choix
 - Skyblock server (This subgame consists in building a world in the airs with for beginning a small island with 3x3 dirt. A quest system permits to the player to evolve in-game and give you new items/components.)
-- Magichet [https://forum.minetest.net/viewtopic.php?f=15&t=10507&p=187778#p187778] (This subgame consists to become a wizard in a magical world : You are a sorcerer and you like that!)
+- Magichet [from this forum topic](https://forum.minetest.net/viewtopic.php?f=15&t=10507&p=187778#p187778) (This subgame consists to become a wizard in a magical world : You are a sorcerer and you like that!)
 - Reach the surface [original Idea coming from here](https://forum.minetest.net/viewtopic.php?f=3&t=13043&view=unread#p187252) (This subgame consists to appear at -2 000 or deeper, and the goal is to reach the surface. When you reach it, you can finally build whatever you want!)
 - Minetest Arena, Free For All Arena or Team Death Match Arena (This subgame consists to make a fight with no end in a big arena, with or without team. You are here just to fight!)
 - Minetest Defence (This subgame consists to build a fortress in cooperation with other players to resist as long as possible to the monsters waves.)
