@@ -11,7 +11,7 @@
  - MinetestForFun SKYBLOCK : Mg, Darcidride
  - MinetestForFun MAGICHET : 
  - MinetestForFun REACH THE SURFACE :
- - MinetestForFun ARENA :
+ - MinetestForFun ARENA : Obani
  - MinetestForFun DEFENSE :
  - MinetestForFun BROS :
  - MinetestForFun BATTLE TOWERS :
