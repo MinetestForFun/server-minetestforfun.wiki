@@ -1,17 +1,17 @@
 #### Choix
-- Skyblock server (subgame consistant à bâtir un monde dans les airs avec pour commencement un petit îlot de 3x3 de terre. Un système de quêtes et d'avancements permet d'évoluer dans le jeu.)
-- Magichet [https://forum.minetest.net/viewtopic.php?f=15&t=10507&p=187778#p187778] (subgame consistant à incarné un magicien dans un monde féérique amplie de magie, vous êtes un sorcier et vous aimez ça !)
-- Reach the surface [idée original provenant d'ici https://forum.minetest.net/viewtopic.php?f=3&t=13043&view=unread#p187252] (subgame consistant à apparaitre en -2 000, et ayant pour but d'atteindre la surface, quand vous atteignez la surface, vous pouvez enfin construire ce que vous voulez !)
-- Minetest Arena, arene+FA ou Arène+TDM (subgame consistant à ce battre sans cesse dans une grande arène, en chacun pour soit ou en équipe contre équipe, ont est là pour ce bastonner à volonté !)
-- Minetest Defense (subgame consistant à construire une forteresse en coopération avec d'autres joueurs pour résister le plus longtemps aux monstrs qui arrive)
-- Minetest Bros (Mario Bros like game, with 10 to 20 single different races/JumpingPuzzle with a duration of 5 minutes, and a point to reach for win the game)
-- Battle Towers [https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127] (subgame consistant à vider des donjons seuls ou en groupe pour piller leurs trésors !)
+- Skyblock server (This subgame consists in building a world in the airs with for beginning a small island with 3x3 dirt. A quest system permits to the player to evolve in-game.)
+- Magichet [https://forum.minetest.net/viewtopic.php?f=15&t=10507&p=187778#p187778] (THis subgame consist to become a wizard in a magical world : You are a sorcerer and you like that !)
+- Reach the surface [original Idea coming from here https://forum.minetest.net/viewtopic.php?f=3&t=13043&view=unread#p187252] (This subgame consist to appear at -2 000, and to have for goal to reach the surface. When you reach it, you can finally build whatever you want !)
+- Minetest Arena, Free For All Arena or Team Death Match Arena (This subgame consist to make a fight with no end in a big arena, with or without a team. We are here just to fight !)
+- Minetest Defence (This subgame consist to build a forteress in cooperation with other players to resist to monsters waves has long has possible )
+- Minetest Bros (Mario Bros like game, with 10 to 20 single different races/JumpingPuzzle (or more?) with a duration of 5 minutes, and a point to reach for win the game)
+- Battle Towers [https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127] (This subgame consists to take tresors in dungeons full of traps and monsters !)
 
 #### VOTE
- - MinetestForFun SKYBLOCK : Mg, Darcidride, Crabman
- - MinetestForFun MAGICHET : JAPP
- - MinetestForFun REACH THE SURFACE :
- - MinetestForFun ARENA :
- - MinetestForFun DEFENSE :
- - MinetestForFun BROS : Obani
- - MinetestForFun BATTLE TOWERS :
+ - MinetestForFun **SKYBLOCK** : Mg, Darcidride, Crabman
+ - MinetestForFun **MAGICHET : JAPP
+ - MinetestForFun **REACH THE SURFACE** :
+ - MinetestForFun **ARENA** :
+ - MinetestForFun **DEFENCE** :
+ - MinetestForFun **BROS** : Obani
+ - MinetestForFun **BATTLE TOWERS** :
