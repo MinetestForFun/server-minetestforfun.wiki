@@ -12,6 +12,6 @@
  - MinetestForFun **MAGICHET** : *JAPP*
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
- - MinetestForFun **DEFENCE** :
+ - MinetestForFun **DEFENCE** : *palige*
  - MinetestForFun **BROS** : *Obani*
  - MinetestForFun **BATTLE TOWERS** :
