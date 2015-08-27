@@ -13,5 +13,5 @@
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
  - MinetestForFun **DEFENCE** : *palige*, *Cyberpangolin*
- - MinetestForFun **BROS** : *Obani*
+ - MinetestForFun **BROS** : *Obani*, *Gael-de-Sailly*
  - MinetestForFun **BATTLE TOWERS** :
