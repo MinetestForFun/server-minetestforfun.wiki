@@ -8,10 +8,10 @@
 - Battle Towers [https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127] (This subgame consists to take tresors in dungeons full of traps and monsters !)
 
 #### VOTE
- - MinetestForFun **SKYBLOCK** : Mg, Darcidride, Crabman
- - MinetestForFun **MAGICHET** : JAPP
+ - MinetestForFun **SKYBLOCK** : *Mg*, *Darcidride*, *Crabman*
+ - MinetestForFun **MAGICHET** : *JAPP*
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
  - MinetestForFun **DEFENCE** :
- - MinetestForFun **BROS** : Obani
+ - MinetestForFun **BROS** : *Obani*
  - MinetestForFun **BATTLE TOWERS** :
