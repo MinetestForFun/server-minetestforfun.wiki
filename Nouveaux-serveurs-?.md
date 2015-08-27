@@ -13,5 +13,5 @@
  - MinetestForFun REACH THE SURFACE :
  - MinetestForFun ARENA :
  - MinetestForFun DEFENSE :
- - MinetestForFun BROS :
+ - MinetestForFun BROS : Obani
  - MinetestForFun BATTLE TOWERS :
