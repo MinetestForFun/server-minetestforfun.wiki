@@ -12,6 +12,6 @@
  - MinetestForFun **MAGICHET** : *JAPP*
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
- - MinetestForFun **DEFENCE** : *palige*, *Cyberpangolin*, *jg*, *Ataron*
+ - MinetestForFun **DEFENCE** : *palige*, *Cyberpangolin*, *jg*, *Ataron*, *fabienwang*
  - MinetestForFun **BROS** : *Obani*, *Gael-de-Sailly*
  - MinetestForFun **BATTLE TOWERS** : *Remi-de-Pain*
