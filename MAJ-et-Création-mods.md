@@ -27,6 +27,10 @@ système pvp : les joueurs ont une couleurs verte de pseudos par défaut, et plu
 
 - https://forum.minetest.net/viewtopic.php?f=9&t=13018&view=unread#p186856
 
+- PVP-Button, utile pour des serveurs à nous ? https://forum.minetest.net/viewtopic.php?f=9&t=13137&view=unread#unread
+
+- server-essentials, rationnalise nos divers mod de ../_misc ? https://forum.minetest.net/viewtopic.php?f=11&t=12445
+
 
 ###Normal priorité
 
