@@ -13,6 +13,7 @@
  - MinetestForFun **SKYBLOCK** : *Mg*, *Darcidride*, *Crabman*, *gravgun*, *b91b*
  - ~~MinetestForFun **MAGICHET** : *JAPP*~~
  - MinetestForFun **CREATIVE** : 
+ - MinetestForFun **ADVENTURER** : 
  - MinetestForFun **REACH THE SURFACE** :
  - MinetestForFun **ARENA** :
  - MinetestForFun **DEFENCE** : *palige*, *Cyberpangolin*, *jg*, *Ataron*, *fabienwang*
