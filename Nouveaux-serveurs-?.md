@@ -10,7 +10,7 @@
 - Battle Towers [from this topic forum](https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127) (This subgame consists to sack treasurers in dungeons full of monsters and traps!)
 
 #### VOTE (order by code duration/difficulty)
- - ~~MinetestForFun **SKYBLOCK** :~~*Mg*, *Darcidride*, *Crabman*, *gravgun*, *b91b*~~ Done.
+ - ~~MinetestForFun **SKYBLOCK** :~~ ~~*Mg*, *Darcidride*, *Crabman*, *gravgun*, *b91b*~~ Done.
  - ~~MinetestForFun **CREATIVE** :~~ Done.
  - MinetestForFun **ADVENTURER** : 
  - MinetestForFun **REACH THE SURFACE** :
