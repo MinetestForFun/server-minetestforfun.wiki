@@ -8,6 +8,7 @@
 - Minetest Defence (This subgame consists to build a fortress in cooperation with other players to resist as long as possible to the monsters waves.)
 - Minetest Bros (Mario Bros like game, with 10 to 20 single different races/JumpingPuzzle with a duration of approximatively 5 minutes, and a point to reach for win the game.)
 - Battle Towers [from this topic forum](https://forum.minetest.net/viewtopic.php?f=9&t=13101&p=188182#p188127) (This subgame consists to sack treasurers in dungeons full of monsters and traps!)
+- Some ideas for an use with this "toy story" beautiful [map](https://forum.minetest.net/viewtopic.php?f=12&t=9440&view=unread#p145578) ?
 
 #### VOTE (order by code duration/difficulty)
  - ~~MinetestForFun **SKYBLOCK** :~~ ~~*Mg*, *Darcidride*, *Crabman*, *gravgun*, *b91b*~~ Done.
