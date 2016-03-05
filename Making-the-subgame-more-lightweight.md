@@ -46,4 +46,4 @@ Disabled mod | MT version | MFF Commit | RAM usage
 ### Old results
 Disabled mod | MT version | MFF Commit | RAM usage
 -------------|------------|------------|----------
-**OLD** `ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `953684 kB` = **`954 MB` !!!**
+`ambience`   | [b30e8d8](/minetest/minetest/commit/b30e8d8ec689fbb65b1cee6fb6ff79322b204d0d) | [b061ea6](MinetestForFun/minetest-minetestforfun-server/commit/b061ea63931975c2c6e93d5346091544ac9c6de6) | `953684 kB` = **`954 MB` !!!**
