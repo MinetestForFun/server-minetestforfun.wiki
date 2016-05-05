@@ -33,6 +33,7 @@ Please note disabling a mod also disables mod that have a hard dependency on it.
 
 Disabled mod | MT version | MFF Commit | RAM usage
 -------------|------------|------------|----------
+`u_skins`    | [d82c5da](/minetest/minetest/commit/d82c5da0dccb1f30250725d17c3f373aacdda0e2) | [b40a199](/MinetestForFun/server-minetestforfun/commit/b40a199104fad34edb4f4945f67b4e7912a14a53) | `72968 kB` = **`73 MB`!**
 `stained_glass` | [033a510](/minetest/minetest/commit/033a510cf3f5b6bc36c976bec18ab98e69fb0d5e) | [b40a199](/MinetestForFun/server-minetestforfun/commit/b40a199104fad34edb4f4945f67b4e7912a14a53) | `10152 kB` = `10 MB`
 `colouredstonebricks` | [033a510](/minetest/minetest/commit/033a510cf3f5b6bc36c976bec18ab98e69fb0d5e) | [b40a199](/MinetestForFun/server-minetestforfun/commit/b40a199104fad34edb4f4945f67b4e7912a14a53) | `48388 kB` = **`48 MB`**
 `moreblocks` (`colouredstonebricks`, `stained_glass`) | [033a510](/minetest/minetest/commit/033a510cf3f5b6bc36c976bec18ab98e69fb0d5e) | [b40a199](/MinetestForFun/server-minetestforfun/commit/b40a199104fad34edb4f4945f67b4e7912a14a53) | `794016 kB` = **`794 MB`!!!**
